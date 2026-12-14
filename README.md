@@ -118,9 +118,17 @@ Os programas são independentes e alguns solicitam informações pelo terminal u
 **Linguagem utilizada no desenvolvimento dos exercícios:** Python
 
 ---
+<div align="center">
 
-\<p align="center">
-&#x20; Desenvolvido por \<strong>Vitor Oliveira\</strong> 🚀
-&#x20; \<br>
-&#x20; \<em>Aprendendo, praticando e evoluindo um código de cada vez.\</em>
-\</p>
+Desenvolvido por Vitor Oliveira
+
+Estudando, praticando e evoluindo através da programação.
+
+</div>
+
+
+
+
+
+
+Show less
