@@ -73,12 +73,15 @@ Os programas são independentes e vários solicitam informações pelo terminal 
 - Python 3
 - Visual Studio Code (ambiente de edição, quando utilizado)
 
-## Créditos
+ Créditos
 
-Conteúdo estudado com apoio das aulas em vídeo do **Curso em Vídeo**, ministradas por Gustavo Guanabara.
+Curso: Curso em Vídeo
+Professor: Gustavo Guanabara
+Linguagem utilizada nas aulas: Portugol
+Linguagem utilizada no desenvolvimento dos exercícios: Python
 
-Este repositório é um registro pessoal de prática e aprendizado. Os exercícios não substituem o material didático original.
-
----
-
-Desenvolvido durante meus estudos de lógica de programação e Python.
+<p align="center">
+  Desenvolvido por <strong>Vitor Oliveira</strong> 🚀
+  <br>
+  <em>Aprendendo, praticando e evoluindo um código de cada vez.</em>
+</p>
