@@ -60,7 +60,6 @@ python-curso-em-video/
     ├── busca_binaria.py
     ├── calculadora_menu.py
     ├── classificacao_triangulo.py
-    ├── par_ou_impar.py
     └── sistema_doacoes.py
 ```
 
