@@ -1,10 +1,11 @@
 #  Python — Curso em Vídeo
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/Python-3.x-blue?logo=python&logoColor=white](https://img.shields.io/badge/Python-3.x-blue?logo=python\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Status-Em%20desenvolvimento-yellow](https://img.shields.io/badge/Status-Em%20desenvolvimento-yellow)" />
-&#x20; \<img src="[https://img.shields.io/badge/Objetivo-Aprendizado-success](https://img.shields.io/badge/Objetivo-Aprendizado-success)" />
-\</p>
+<div align="center">
+
+
+
+
+</div>
 
 Repositório dedicado aos meus estudos de **lógica de programação e Python**, reunindo exercícios, desafios e pequenos projetos desenvolvidos durante minha jornada de aprendizado.
 
@@ -129,6 +130,3 @@ Estudando, praticando e evoluindo através da programação.
 
 
 
-
-
-Show less
